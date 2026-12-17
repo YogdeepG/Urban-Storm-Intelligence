@@ -1,0 +1,32 @@
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: urban_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: urban_user
+      POSTGRES_PASSWORD: urban_password
+      POSTGRES_DB: urban_storm_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  minio:
+    image: pgsty/silo:RELEASE.2026-09-16T00-00-00Z
+    container_name: urban_minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: urban_admin
+      MINIO_ROOT_PASSWORD: urban_minio_password
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+volumes:
+  postgres_data:
+  minio_data:

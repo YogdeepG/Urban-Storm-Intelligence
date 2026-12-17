@@ -1,0 +1,43 @@
+URBAN STORM INTELLIGENCE – AI ASSISTANCE LOG
+
+The following prompts were used during project development to support
+technical research, troubleshooting, implementation, and documentation.
+
+1. How can NYC 311 complaint data be collected using the NYC Open Data API?
+
+2. How can a large CSV dataset be downloaded in batches without losing
+previously downloaded records?
+
+3. How can missing values, duplicate records, and invalid data be
+identified using Python and Pandas?
+
+4. How can raw NYC 311 data be cleaned and organised into Silver and
+Gold datasets?
+
+5. How can NOAA GHCN-Daily weather data be processed into daily and
+monthly summaries?
+
+6. How can Python connect to MinIO and upload processed datasets?
+
+7. How can weather observations and complaint records be compared
+using monthly aggregation?
+
+8. How can street obstruction complaints be identified and analysed
+by borough and complaint type?
+
+9. How can a Python pipeline execute multiple processing scripts
+in sequence?
+
+10. How can pipeline execution logs and data quality reports be
+implemented?
+
+11. How can a Streamlit dashboard display the results of both
+business objectives?
+
+12. How can errors encountered during development be identified
+and resolved?
+
+Note:
+AI assistance was used for technical guidance, code troubleshooting,
+and improving implementation. Data collection, project execution,
+testing, and verification were carried out as part of the project work.

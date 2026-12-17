@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.DS_Store
+
+# Large datasets
+data/bronze/
+data/silver/
+data/gold/
+
+# Logs
+logs/*.csv
